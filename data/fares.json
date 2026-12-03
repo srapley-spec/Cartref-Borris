@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-01T22:48:56.019Z",
-  "fetchedOn": "2026-12-01",
+  "fetchedAt": "2026-12-03T03:58:24.009Z",
+  "fetchedOn": "2026-12-03",
   "source": "AFerry public route pages (www.aferry.com/en-gb/<route>/)",
   "routes": {
     "HHD-DUB": {
       "url": "https://www.aferry.com/en-gb/holyhead-dublin/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 167,
@@ -58,12 +58,12 @@
       },
       "operatorAvg": {
         "irish": {
-          "amount": 174,
+          "amount": 175,
           "duration": "3h 32min",
           "weeklySailings": 25
         },
         "stena": {
-          "amount": 184,
+          "amount": 185,
           "duration": "3h 30min",
           "weeklySailings": 25
         }
@@ -71,7 +71,7 @@
     },
     "DUB-HHD": {
       "url": "https://www.aferry.com/en-gb/dublin-holyhead/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 170,
@@ -137,7 +137,7 @@
     },
     "FGD-RSL": {
       "url": "https://www.aferry.com/en-gb/fishguard-rosslare/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 199,
@@ -190,7 +190,7 @@
       },
       "operatorAvg": {
         "stena": {
-          "amount": 185,
+          "amount": 187,
           "duration": "3h 45min",
           "weeklySailings": 12
         }
@@ -198,7 +198,7 @@
     },
     "RSL-FGD": {
       "url": "https://www.aferry.com/en-gb/rosslare-fishguard/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 207,
@@ -245,13 +245,13 @@
           "season": "Peak Period"
         },
         "12": {
-          "amount": 171,
+          "amount": 163,
           "season": "Off-Peak"
         }
       },
       "operatorAvg": {
         "stena": {
-          "amount": 171,
+          "amount": 205,
           "duration": "3h 30min",
           "weeklySailings": 12
         }
@@ -259,7 +259,7 @@
     },
     "PEM-RSL": {
       "url": "https://www.aferry.com/en-gb/pembroke-rosslare/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 192,
@@ -320,7 +320,7 @@
     },
     "RSL-PEM": {
       "url": "https://www.aferry.com/en-gb/rosslare-pembroke/",
-      "fetchedOn": "2026-12-01",
+      "fetchedOn": "2026-12-03",
       "monthly": {
         "1": {
           "amount": 392,
@@ -373,7 +373,7 @@
       },
       "operatorAvg": {
         "irish": {
-          "amount": 182,
+          "amount": 180,
           "duration": "4h 1min",
           "weeklySailings": 12
         }
@@ -381,67 +381,19 @@
     }
   },
   "quotes": {
-    "stena-DUB-HHD|2026-12-02|10:15": {
-      "amount": 165,
-      "currency": "GBP",
-      "date": "2026-12-02",
-      "seenOn": "2026-12-01",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/dublin-holyhead/"
-    },
     "irish-DUB-HHD|2026-12-03|19:45": {
       "amount": 161.67,
       "currency": "GBP",
       "date": "2026-12-03",
-      "seenOn": "2026-12-01",
+      "seenOn": "2026-12-03",
       "source": "AFerry latest ticket price",
       "url": "https://www.aferry.com/en-gb/dublin-holyhead/"
-    },
-    "irish-HHD-DUB|2026-12-01|01:30": {
-      "amount": 144,
-      "currency": "GBP",
-      "date": "2026-12-01",
-      "seenOn": "2026-11-30",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
-    },
-    "irish-HHD-DUB|2026-12-01|13:15": {
-      "amount": 142,
-      "currency": "GBP",
-      "date": "2026-12-01",
-      "seenOn": "2026-11-30",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
-    },
-    "stena-HHD-DUB|2026-12-02|16:00": {
-      "amount": 155,
-      "currency": "GBP",
-      "date": "2026-12-02",
-      "seenOn": "2026-12-01",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
-    },
-    "stena-FGD-RSL|2026-12-01|01:30": {
-      "amount": 155,
-      "currency": "GBP",
-      "date": "2026-12-01",
-      "seenOn": "2026-11-30",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/fishguard-rosslare/"
-    },
-    "irish-RSL-PEM|2026-12-02|20:45": {
-      "amount": 305,
-      "currency": "GBP",
-      "date": "2026-12-02",
-      "seenOn": "2026-12-01",
-      "source": "AFerry latest ticket price",
-      "url": "https://www.aferry.com/en-gb/rosslare-pembroke/"
     },
     "irish-HHD-DUB|2026-12-06|19:30": {
       "amount": 154,
       "currency": "GBP",
       "date": "2026-12-06",
-      "seenOn": "2026-12-01",
+      "seenOn": "2026-12-03",
       "source": "AFerry latest ticket price",
       "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
     },
@@ -449,7 +401,7 @@
       "amount": 158,
       "currency": "GBP",
       "date": "2026-12-07",
-      "seenOn": "2026-12-01",
+      "seenOn": "2026-12-03",
       "source": "AFerry latest ticket price",
       "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
     },
@@ -457,7 +409,7 @@
       "amount": 175,
       "currency": "GBP",
       "date": "2026-12-08",
-      "seenOn": "2026-12-01",
+      "seenOn": "2026-12-03",
       "source": "AFerry latest ticket price",
       "url": "https://www.aferry.com/en-gb/dublin-holyhead/"
     },
@@ -465,9 +417,33 @@
       "amount": 179,
       "currency": "GBP",
       "date": "2026-12-03",
-      "seenOn": "2026-12-01",
+      "seenOn": "2026-12-03",
       "source": "AFerry latest ticket price",
       "url": "https://www.aferry.com/en-gb/fishguard-rosslare/"
+    },
+    "irish-HHD-DUB|2026-12-09|13:15": {
+      "amount": 142,
+      "currency": "GBP",
+      "date": "2026-12-09",
+      "seenOn": "2026-12-03",
+      "source": "AFerry latest ticket price",
+      "url": "https://www.aferry.com/en-gb/holyhead-dublin/"
+    },
+    "stena-DUB-HHD|2026-12-03|10:15": {
+      "amount": 179,
+      "currency": "GBP",
+      "date": "2026-12-03",
+      "seenOn": "2026-12-03",
+      "source": "AFerry latest ticket price",
+      "url": "https://www.aferry.com/en-gb/dublin-holyhead/"
+    },
+    "irish-PEM-RSL|2026-12-03|14:45": {
+      "amount": 248,
+      "currency": "GBP",
+      "date": "2026-12-03",
+      "seenOn": "2026-12-03",
+      "source": "AFerry latest ticket price",
+      "url": "https://www.aferry.com/en-gb/pembroke-rosslare/"
     }
   }
 }
