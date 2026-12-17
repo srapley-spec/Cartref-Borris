@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2026-12-17",
   "watchingSince": "2026-11-04",
   "source": "Irish Ferries sailing-updates status tables",
   "fastShipsSeen": {
@@ -10,19 +10,19 @@
       "ship": "James Joyce",
       "arr": "04:45",
       "status": "Arrived",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|07:30": {
       "ship": "Ulysses",
       "arr": "11:00",
       "status": "Arrived",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|13:45": {
       "ship": "James Joyce",
       "arr": "17:15",
-      "status": "Departed",
-      "seenOn": "2026-12-16"
+      "status": "Arrived",
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|19:45": {
       "ship": "Ulysses",
@@ -34,49 +34,49 @@
       "ship": "Ulysses",
       "arr": "05:00",
       "status": "Arrived",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|07:30": {
       "ship": "James Joyce",
       "arr": "11:00",
       "status": "Arrived",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|13:15": {
       "ship": "Ulysses",
       "arr": "16:45",
-      "status": "Departed",
-      "seenOn": "2026-12-16"
+      "status": "Arrived",
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|19:30": {
       "ship": "James Joyce",
       "arr": "23:00",
-      "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "status": "Arrived",
+      "seenOn": "2026-12-17"
     },
     "irish-RSL-PEM|08:45": {
       "ship": "Isle of Innisfree",
       "arr": "12:46",
       "status": "On Time",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-RSL-PEM|20:45": {
       "ship": "Isle of Innisfree",
       "arr": "00:46",
       "status": "On Time",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-PEM-RSL|02:45": {
       "ship": "Isle of Innisfree",
       "arr": "06:46",
       "status": "On Time",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-PEM-RSL|14:45": {
       "ship": "Isle of Innisfree",
       "arr": "18:46",
       "status": "On Time",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|13:45": {
       "ship": "Ulysses",
@@ -94,49 +94,49 @@
       "ship": "Ulysses",
       "arr": "02:00",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|04:30": {
       "ship": "James Joyce",
       "arr": "08:00",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|10:15": {
       "ship": "Ulysses",
       "arr": "13:45",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-DUB-HHD|16:30": {
       "ship": "James Joyce",
       "arr": "20:00",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|04:00": {
       "ship": "Ulysses",
       "arr": "07:30",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|10:00": {
       "ship": "James Joyce",
       "arr": "13:30",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|16:00": {
       "ship": "Ulysses",
       "arr": "19:30",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     },
     "irish-HHD-DUB|22:15": {
       "ship": "James Joyce",
       "arr": "01:45",
       "status": "Early Sailing",
-      "seenOn": "2026-12-16"
+      "seenOn": "2026-12-17"
     }
   },
   "unscheduled": [
