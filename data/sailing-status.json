@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "collectedAt": "2026-12-17T19:16:15.406Z",
+ "collectedAt": "2026-12-17T23:01:37.733Z",
  "collectedOn": "2026-12-17",
  "cadenceNote": "GitHub Actions schedule (see .github/workflows/status.yml); not a guaranteed real-time feed",
  "sources": {
@@ -11,9 +11,9 @@
    "routeIds": [
     "stena-DUB-HHD"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -24,7 +24,7 @@
    "sailingsSeen": 8,
    "checkInMin": 30,
    "checkInNote": "class=\"row customerNotes\"> Latest check-in time Foot passengers: the latest check-in time for all sailings is no later than 40 minutes before the scheduled departure times. Vehicles: the latest check-in time for all sailings is no later that 30 minutes before the scheduled departure times. Premium customers should check-in at least 45 minutes before the scheduled departure times. Notes Important Travel update for Dublin Port If you are travelling to Dublin Port at any time between the 10th and the 13th November, it is important to check the latest public transport information and plan your travel accordingly as there are EU Presidency meetings being held in Dublin. This will lead to some road closures, diversion for some public transport routes and possible delays to journey times. Please allow for extra travel time to Dublin port during this period. Further details are available at www.garda.ie //Called in site.js var d = new Date(2026,12,17,17,52); var offset = d.getTimezoneOffset(); var fd = new Date(d.getTime() - offset * 60000); document.getElementById('x').innerHTML = (fd.getDate().toString().length == 1 ? '0' + fd.getDate() : fd.getDate()) + '.' + (fd.getMonth().toString().length == 1 ? '0' + fd.getMonth() : fd.getMonth()) + '.' + fd.getFullYear().toString().substr(2, 2) + ' ' + (fd.getHours().toString().length == 1 ? '0' + fd.getHours() : fd.getHours()) + ':' + (fd.getMinutes().toString().length == 1 ? '0' + fd.getMinutes() : fd.getMinutes()); function setCorrrectTab() { var todaysDate = new Date(2026, 11, 17); var currDay = todaysDate.getFullYear().toString() + (todaysDate.getMonth() + 1).toString().padStart(2, '0') + todaysDate.getDate().toString().padStart(2, '0'); document.querySelectorAll('[data-day]').forEach(function (i) { i.classList.remove(\"active\"); }) var className = \"dDay-\" + currDay; var activeTab = document.getElementsByClassName(className)[0]; activeTab.classList.add(\"active\"); var activeTabId = activeTab.querySelector('[data-toggle]').getAttribute('href').substr(1); var activePane = document.getElementsByClassName('tab-pane active'); for (i = 0; i (window.jQuery||document.write(\"\\u003Cscript src=\\u0022/lib/jquery/dist/jquery.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-K\\u002BctZQ\\u002BLL8q6tP7I94W\\u002BqzQsfRV2a\\u002BAfHIi9k8z8l9ggpc8X\\u002BYtst4yBo/hH\\u002B8Fk\\u0022\\u003E\\u003C/script\\u003E\")); (window.jQuery && window.jQuery.fn && window.jQuery.fn.modal||document.write(\"\\u003Cscript src=\\u0022/lib/bootstrap/dist/js/bootstrap.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa\\u0022\\u003E\\u003C/script\\u003E\"));",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   },
   "stena-ferrycheck-6": {
    "url": "https://stenalineferrycheck.azurewebsites.net/RouteInfo/details?id=6",
@@ -33,9 +33,9 @@
    "routeIds": [
     "stena-HHD-DUB"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -45,8 +45,8 @@
    ],
    "sailingsSeen": 8,
    "checkInMin": 30,
-   "checkInNote": "class=\"row customerNotes\"> Latest check-in time Foot passengers: the latest check-in time for all sailings is no later than 40 minutes before the scheduled departure times. Vehicles: the latest check-in time for all sailings is no later that 30 minutes before the scheduled departure times. Premium customers should check-in at least 45 minutes before the scheduled departure times. //Called in site.js var d = new Date(2026,12,17,14,13); var offset = d.getTimezoneOffset(); var fd = new Date(d.getTime() - offset * 60000); document.getElementById('x').innerHTML = (fd.getDate().toString().length == 1 ? '0' + fd.getDate() : fd.getDate()) + '.' + (fd.getMonth().toString().length == 1 ? '0' + fd.getMonth() : fd.getMonth()) + '.' + fd.getFullYear().toString().substr(2, 2) + ' ' + (fd.getHours().toString().length == 1 ? '0' + fd.getHours() : fd.getHours()) + ':' + (fd.getMinutes().toString().length == 1 ? '0' + fd.getMinutes() : fd.getMinutes()); function setCorrrectTab() { var todaysDate = new Date(2026, 11, 17); var currDay = todaysDate.getFullYear().toString() + (todaysDate.getMonth() + 1).toString().padStart(2, '0') + todaysDate.getDate().toString().padStart(2, '0'); document.querySelectorAll('[data-day]').forEach(function (i) { i.classList.remove(\"active\"); }) var className = \"dDay-\" + currDay; var activeTab = document.getElementsByClassName(className)[0]; activeTab.classList.add(\"active\"); var activeTabId = activeTab.querySelector('[data-toggle]').getAttribute('href').substr(1); var activePane = document.getElementsByClassName('tab-pane active'); for (i = 0; i (window.jQuery||document.write(\"\\u003Cscript src=\\u0022/lib/jquery/dist/jquery.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-K\\u002BctZQ\\u002BLL8q6tP7I94W\\u002BqzQsfRV2a\\u002BAfHIi9k8z8l9ggpc8X\\u002BYtst4yBo/hH\\u002B8Fk\\u0022\\u003E\\u003C/script\\u003E\")); (window.jQuery && window.jQuery.fn && window.jQuery.fn.modal||document.write(\"\\u003Cscript src=\\u0022/lib/bootstrap/dist/js/bootstrap.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa\\u0022\\u003E\\u003C/script\\u003E\"));",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "checkInNote": "class=\"row customerNotes\"> Latest check-in time Foot passengers: the latest check-in time for all sailings is no later than 40 minutes before the scheduled departure times. Vehicles: the latest check-in time for all sailings is no later that 30 minutes before the scheduled departure times. Premium customers should check-in at least 45 minutes before the scheduled departure times. //Called in site.js var d = new Date(2026,12,17,20,52); var offset = d.getTimezoneOffset(); var fd = new Date(d.getTime() - offset * 60000); document.getElementById('x').innerHTML = (fd.getDate().toString().length == 1 ? '0' + fd.getDate() : fd.getDate()) + '.' + (fd.getMonth().toString().length == 1 ? '0' + fd.getMonth() : fd.getMonth()) + '.' + fd.getFullYear().toString().substr(2, 2) + ' ' + (fd.getHours().toString().length == 1 ? '0' + fd.getHours() : fd.getHours()) + ':' + (fd.getMinutes().toString().length == 1 ? '0' + fd.getMinutes() : fd.getMinutes()); function setCorrrectTab() { var todaysDate = new Date(2026, 11, 17); var currDay = todaysDate.getFullYear().toString() + (todaysDate.getMonth() + 1).toString().padStart(2, '0') + todaysDate.getDate().toString().padStart(2, '0'); document.querySelectorAll('[data-day]').forEach(function (i) { i.classList.remove(\"active\"); }) var className = \"dDay-\" + currDay; var activeTab = document.getElementsByClassName(className)[0]; activeTab.classList.add(\"active\"); var activeTabId = activeTab.querySelector('[data-toggle]').getAttribute('href').substr(1); var activePane = document.getElementsByClassName('tab-pane active'); for (i = 0; i (window.jQuery||document.write(\"\\u003Cscript src=\\u0022/lib/jquery/dist/jquery.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-K\\u002BctZQ\\u002BLL8q6tP7I94W\\u002BqzQsfRV2a\\u002BAfHIi9k8z8l9ggpc8X\\u002BYtst4yBo/hH\\u002B8Fk\\u0022\\u003E\\u003C/script\\u003E\")); (window.jQuery && window.jQuery.fn && window.jQuery.fn.modal||document.write(\"\\u003Cscript src=\\u0022/lib/bootstrap/dist/js/bootstrap.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa\\u0022\\u003E\\u003C/script\\u003E\"));",
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   },
   "stena-ferrycheck-7": {
    "url": "https://stenalineferrycheck.azurewebsites.net/RouteInfo/details?id=7",
@@ -55,9 +55,9 @@
    "routeIds": [
     "stena-RSL-FGD"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -68,7 +68,7 @@
    "sailingsSeen": 4,
    "checkInMin": 30,
    "checkInNote": "class=\"row customerNotes\"> Latest check-in time Check-in opens 2 hours before departure. Foot passengers: the latest check-in time for all sailings is no later than 40 minutes before the scheduled departure times. Vehicles: the latest check-in time for all sailings is no later that 30 minutes before the scheduled departure times. Premium customers should check-in at least 75 minutes before the scheduled departure times. //Called in site.js var d = new Date(2026,12,17,14,4); var offset = d.getTimezoneOffset(); var fd = new Date(d.getTime() - offset * 60000); document.getElementById('x').innerHTML = (fd.getDate().toString().length == 1 ? '0' + fd.getDate() : fd.getDate()) + '.' + (fd.getMonth().toString().length == 1 ? '0' + fd.getMonth() : fd.getMonth()) + '.' + fd.getFullYear().toString().substr(2, 2) + ' ' + (fd.getHours().toString().length == 1 ? '0' + fd.getHours() : fd.getHours()) + ':' + (fd.getMinutes().toString().length == 1 ? '0' + fd.getMinutes() : fd.getMinutes()); function setCorrrectTab() { var todaysDate = new Date(2026, 11, 17); var currDay = todaysDate.getFullYear().toString() + (todaysDate.getMonth() + 1).toString().padStart(2, '0') + todaysDate.getDate().toString().padStart(2, '0'); document.querySelectorAll('[data-day]').forEach(function (i) { i.classList.remove(\"active\"); }) var className = \"dDay-\" + currDay; var activeTab = document.getElementsByClassName(className)[0]; activeTab.classList.add(\"active\"); var activeTabId = activeTab.querySelector('[data-toggle]').getAttribute('href').substr(1); var activePane = document.getElementsByClassName('tab-pane active'); for (i = 0; i (window.jQuery||document.write(\"\\u003Cscript src=\\u0022/lib/jquery/dist/jquery.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-K\\u002BctZQ\\u002BLL8q6tP7I94W\\u002BqzQsfRV2a\\u002BAfHIi9k8z8l9ggpc8X\\u002BYtst4yBo/hH\\u002B8Fk\\u0022\\u003E\\u003C/script\\u003E\")); (window.jQuery && window.jQuery.fn && window.jQuery.fn.modal||document.write(\"\\u003Cscript src=\\u0022/lib/bootstrap/dist/js/bootstrap.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa\\u0022\\u003E\\u003C/script\\u003E\"));",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   },
   "stena-ferrycheck-8": {
    "url": "https://stenalineferrycheck.azurewebsites.net/RouteInfo/details?id=8",
@@ -77,9 +77,9 @@
    "routeIds": [
     "stena-FGD-RSL"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -90,7 +90,7 @@
    "sailingsSeen": 4,
    "checkInMin": 60,
    "checkInNote": "class=\"row customerNotes\"> Latest check-in time Check-in opens 2 hours before departure. Foot passengers: the latest check-in time for all sailings is no later than 60 minutes before the scheduled departure times. Vehicles: the latest check-in time for all sailings is no later that 60 minutes before the scheduled departure times. Premium customers should check-in at least 75 minutes before the scheduled departure times. //Called in site.js var d = new Date(2026,12,17,1,19); var offset = d.getTimezoneOffset(); var fd = new Date(d.getTime() - offset * 60000); document.getElementById('x').innerHTML = (fd.getDate().toString().length == 1 ? '0' + fd.getDate() : fd.getDate()) + '.' + (fd.getMonth().toString().length == 1 ? '0' + fd.getMonth() : fd.getMonth()) + '.' + fd.getFullYear().toString().substr(2, 2) + ' ' + (fd.getHours().toString().length == 1 ? '0' + fd.getHours() : fd.getHours()) + ':' + (fd.getMinutes().toString().length == 1 ? '0' + fd.getMinutes() : fd.getMinutes()); function setCorrrectTab() { var todaysDate = new Date(2026, 11, 17); var currDay = todaysDate.getFullYear().toString() + (todaysDate.getMonth() + 1).toString().padStart(2, '0') + todaysDate.getDate().toString().padStart(2, '0'); document.querySelectorAll('[data-day]').forEach(function (i) { i.classList.remove(\"active\"); }) var className = \"dDay-\" + currDay; var activeTab = document.getElementsByClassName(className)[0]; activeTab.classList.add(\"active\"); var activeTabId = activeTab.querySelector('[data-toggle]').getAttribute('href').substr(1); var activePane = document.getElementsByClassName('tab-pane active'); for (i = 0; i (window.jQuery||document.write(\"\\u003Cscript src=\\u0022/lib/jquery/dist/jquery.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-K\\u002BctZQ\\u002BLL8q6tP7I94W\\u002BqzQsfRV2a\\u002BAfHIi9k8z8l9ggpc8X\\u002BYtst4yBo/hH\\u002B8Fk\\u0022\\u003E\\u003C/script\\u003E\")); (window.jQuery && window.jQuery.fn && window.jQuery.fn.modal||document.write(\"\\u003Cscript src=\\u0022/lib/bootstrap/dist/js/bootstrap.min.js\\u0022 crossorigin=\\u0022anonymous\\u0022 integrity=\\u0022sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa\\u0022\\u003E\\u003C/script\\u003E\"));",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   },
   "irish-dublin-holyhead": {
    "url": "https://www.irishferries.com/ie-en/sailing-updates/dublin-holyhead/",
@@ -100,9 +100,9 @@
     "irish-DUB-HHD",
     "irish-HHD-DUB"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -115,7 +115,7 @@
    "sailingsSeen": 32,
    "checkInMin": 30,
    "checkInNote": "All sailings are shown in local times. Latest check in 30 minutes before departure",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   },
   "irish-rosslare-pembroke": {
    "url": "https://www.irishferries.com/ie-en/sailing-updates/rosslare-pembroke/",
@@ -125,9 +125,9 @@
     "irish-RSL-PEM",
     "irish-PEM-RSL"
    ],
-   "attemptedAt": "2026-12-17T19:16:15.406Z",
+   "attemptedAt": "2026-12-17T23:01:37.733Z",
    "ok": true,
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "httpStatus": 200,
    "error": null,
    "warnings": [],
@@ -140,28 +140,28 @@
    "sailingsSeen": 16,
    "checkInMin": 30,
    "checkInNote": "All sailings are shown in local times. Latest check in 30 minutes before departure",
-   "lastGoodAt": "2026-12-17T19:16:15.406Z"
+   "lastGoodAt": "2026-12-17T23:01:37.733Z"
   }
  },
  "coverage": {
   "irish-DUB-HHD|2026-12-16": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-16": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-16": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-16": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-16": {
@@ -186,102 +186,102 @@
   },
   "irish-DUB-HHD|2026-12-17": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-17": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-17": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-17": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-17": {
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-17": {
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-17": {
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-17": {
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-18": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-18": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-18": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-18": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-18": {
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-18": {
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-18": {
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-18": {
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-19": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-19": {
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-19": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-19": {
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   }
  },
@@ -536,7 +536,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-17|07:30": {
@@ -559,7 +559,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-17|13:45": {
@@ -582,7 +582,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-17|19:45": {
@@ -605,7 +605,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-18|01:15": {
@@ -628,7 +628,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-18|07:30": {
@@ -651,7 +651,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-18|13:45": {
@@ -674,7 +674,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-DUB-HHD|2026-12-18|19:45": {
@@ -697,7 +697,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-5",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-17|01:30": {
@@ -720,7 +720,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-17|07:30": {
@@ -743,7 +743,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-17|13:15": {
@@ -766,7 +766,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-17|19:30": {
@@ -779,9 +779,9 @@
    "arr": "23:00",
    "arrDate": "2026-12-17",
    "ship": "Stena Estrid",
-   "statusLabel": "On Time",
-   "statusCode": "14",
-   "status": "on-time",
+   "statusLabel": "Departed",
+   "statusCode": "7",
+   "status": "departed",
    "notice": null,
    "originalDep": null,
    "revisedDep": null,
@@ -789,7 +789,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-18|01:30": {
@@ -812,7 +812,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-18|07:30": {
@@ -835,7 +835,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-18|13:15": {
@@ -858,7 +858,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-HHD-DUB|2026-12-18|19:30": {
@@ -881,7 +881,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-6",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-17|08:15": {
@@ -904,7 +904,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-17|19:30": {
@@ -927,7 +927,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-18|08:15": {
@@ -950,7 +950,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-RSL-FGD|2026-12-18|19:30": {
@@ -973,7 +973,7 @@
    "replacement": null,
    "checkInMin": 30,
    "source": "stena-ferrycheck-7",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-17|01:30": {
@@ -996,7 +996,7 @@
    "replacement": null,
    "checkInMin": 60,
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-17|14:00": {
@@ -1019,7 +1019,7 @@
    "replacement": null,
    "checkInMin": 60,
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-18|01:30": {
@@ -1042,7 +1042,7 @@
    "replacement": null,
    "checkInMin": 60,
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "stena-FGD-RSL|2026-12-18|14:00": {
@@ -1065,7 +1065,7 @@
    "replacement": null,
    "checkInMin": 60,
    "source": "stena-ferrycheck-8",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-16|02:00": {
@@ -1087,7 +1087,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-16|08:05": {
@@ -1109,7 +1109,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-16|14:30": {
@@ -1131,7 +1131,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-16|22:30": {
@@ -1153,7 +1153,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-16|02:40": {
@@ -1175,7 +1175,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-16|08:15": {
@@ -1197,7 +1197,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-16|14:10": {
@@ -1219,7 +1219,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-16|20:15": {
@@ -1241,7 +1241,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-17|04:30": {
@@ -1263,7 +1263,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-17|10:15": {
@@ -1285,7 +1285,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-17|16:30": {
@@ -1298,8 +1298,8 @@
    "arr": "20:00",
    "arrDate": "2026-12-17",
    "ship": "James Joyce",
-   "statusLabel": "Departed",
-   "status": "departed",
+   "statusLabel": "Arrived",
+   "status": "arrived",
    "notice": "Irish Ferries: We wish to advise that due to berth and operational constraints (extraordinary) at Holyhead port, your sailing from Dublin on 17/12/2026 at 14:30 has a later departure time of 16:30. Latest check-in time is 30 minutes before departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/ Please note that our latest sailing information is available at: https://www.irishferries.com/sailingupdate",
    "originalDep": null,
    "revisedDep": null,
@@ -1307,7 +1307,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-17|22:30": {
@@ -1320,16 +1320,16 @@
    "arr": "02:00",
    "arrDate": "2026-12-18",
    "ship": "Ulysses",
-   "statusLabel": "Early Sailing",
-   "status": "early",
-   "notice": "Irish Ferries: We wish to advise that due to berth and operational constraints (extraordinary) at Holyhead port, your sailing from Dublin on 17/12/2026 at 20:55 has a later departure time of 22:30. Latest check-in time is 30 minutes before departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/ Please note that our latest sailing information is available at: https://www.irishferries.com/sailingupdate",
+   "statusLabel": "Delayed",
+   "status": "delayed",
+   "notice": "Delayed by 30min approx due to weather. Irish Ferries: We wish to advise that due to berth and operational constraints (extraordinary) at Holyhead port, your sailing from Dublin on 17/12/2026 at 20:55 has a later departure time of 22:30. Latest check-in time is 30 minutes before departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/ Please note that our latest sailing information is available at: https://www.irishferries.com/sailingupdate",
    "originalDep": null,
    "revisedDep": null,
    "replacement": null,
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-17|02:40": {
@@ -1351,7 +1351,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-17|10:00": {
@@ -1373,7 +1373,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-17|16:00": {
@@ -1386,8 +1386,8 @@
    "arr": "19:30",
    "arrDate": "2026-12-17",
    "ship": "Ulysses",
-   "statusLabel": "Departed",
-   "status": "departed",
+   "statusLabel": "Arrived",
+   "status": "arrived",
    "notice": "Irish Ferries wishes to advise that the 16:00 Holyhead to Dublin Ulysses sailing on 17/12/2026 sailed at the later time of 17.00 due to adverse weather. This now gives an estimated time of arrival in Dublin of 20.30hrs. We apologise for the inconvenience caused by this delayed departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/",
    "originalDep": null,
    "revisedDep": null,
@@ -1395,10 +1395,10 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
-  "irish-HHD-DUB|2026-12-17|20:15": {
+  "irish-HHD-DUB|2026-12-17|22:15": {
    "operator": "irish",
    "from": "HHD",
    "to": "DUB",
@@ -1408,16 +1408,16 @@
    "arr": "01:45",
    "arrDate": "2026-12-18",
    "ship": "James Joyce",
-   "statusLabel": "Early Sailing",
-   "status": "early",
-   "notice": "We wish to advise that for operational reasons your 17/12/2026 20:15 Holyhead to Dublin James Joyce sailing will depart at later time of 22:15. Latest check-in time is 30 minutes before departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/ Please note that our latest sailing information is available at: https://www.irishferries.com/sailingupdate",
-   "originalDep": "20:15",
+   "statusLabel": "Delayed",
+   "status": "delayed",
+   "notice": "Irish Ferries wishes to advise that the 22:15 Holyhead to Dublin James Joyce sailing on 17/12/2026 will be delayed by up to 1 hour. ( weather ) Please be advised that the latest check-in time is now 22.15. We apologise for the inconvenience caused by this delayed departure. If you would like to contact us, please see the following information that will help you: E-mail: info@irishferries.com Republic of Ireland Residents please call: 0818 300 400. Northern Ireland Residents please call: 00353 818 300 400. UK Residents please call - 03717 300 400 / 0044 3717 300 400. For the opening hours of the above lines, please see: https://www.irishferries.com/uk-en/contact-us/",
+   "originalDep": null,
    "revisedDep": null,
    "replacement": null,
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-18|02:00": {
@@ -1439,7 +1439,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-18|08:05": {
@@ -1461,7 +1461,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-18|14:30": {
@@ -1483,7 +1483,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-18|20:55": {
@@ -1505,7 +1505,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-18|02:40": {
@@ -1527,7 +1527,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-18|08:15": {
@@ -1549,7 +1549,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-18|14:10": {
@@ -1571,7 +1571,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-18|20:15": {
@@ -1593,7 +1593,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-19|02:00": {
@@ -1615,7 +1615,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-19|08:05": {
@@ -1637,7 +1637,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-19|14:30": {
@@ -1659,7 +1659,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-DUB-HHD|2026-12-19|20:55": {
@@ -1681,7 +1681,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-19|02:40": {
@@ -1703,7 +1703,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-19|08:15": {
@@ -1725,7 +1725,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-19|14:10": {
@@ -1747,7 +1747,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-HHD-DUB|2026-12-19|20:15": {
@@ -1769,7 +1769,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-dublin-holyhead",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-16|08:45": {
@@ -1791,7 +1791,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-16|20:45": {
@@ -1813,7 +1813,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-16|02:45": {
@@ -1835,7 +1835,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-16|14:45": {
@@ -1857,7 +1857,7 @@
    "checkInMin": 30,
    "tab": "yesterday",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-17|08:45": {
@@ -1879,7 +1879,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-17|20:45": {
@@ -1901,7 +1901,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-17|02:45": {
@@ -1923,7 +1923,7 @@
    "checkInMin": 30,
    "tab": "today",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-18|08:45": {
@@ -1945,7 +1945,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-18|20:45": {
@@ -1967,7 +1967,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-18|02:45": {
@@ -1989,7 +1989,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-18|14:45": {
@@ -2011,7 +2011,7 @@
    "checkInMin": 30,
    "tab": "tomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-19|08:45": {
@@ -2033,7 +2033,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-RSL-PEM|2026-12-19|20:45": {
@@ -2055,7 +2055,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-19|02:45": {
@@ -2077,7 +2077,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   },
   "irish-PEM-RSL|2026-12-19|14:45": {
@@ -2099,7 +2099,7 @@
    "checkInMin": 30,
    "tab": "dayaftertomorrow",
    "source": "irish-rosslare-pembroke",
-   "fetchedAt": "2026-12-17T19:16:15.406Z",
+   "fetchedAt": "2026-12-17T23:01:37.733Z",
    "operatorUpdatedAt": null
   }
  },
@@ -2197,7 +2197,7 @@
    "date": "2026-12-17",
    "dep": "19:30",
    "ship": "Stena Estrid",
-   "status": "on-time",
+   "status": "departed",
    "reason": "time not in timetable"
   },
   {
@@ -2261,7 +2261,7 @@
    "date": "2026-12-17",
    "dep": "16:30",
    "ship": "James Joyce",
-   "status": "departed",
+   "status": "arrived",
    "reason": "time not in timetable"
   },
   {
@@ -2269,7 +2269,7 @@
    "date": "2026-12-17",
    "dep": "22:30",
    "ship": "Ulysses",
-   "status": "early",
+   "status": "delayed",
    "reason": "time not in timetable"
   },
   {
@@ -2293,7 +2293,7 @@
    "date": "2026-12-17",
    "dep": "16:00",
    "ship": "Ulysses",
-   "status": "departed",
+   "status": "arrived",
    "reason": "time not in timetable"
   },
   {
@@ -2301,7 +2301,7 @@
    "date": "2026-12-17",
    "dep": "22:15",
    "ship": "James Joyce",
-   "status": "early",
+   "status": "delayed",
    "reason": "time not in timetable"
   },
   {
