@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "watchingSince": "2026-11-04",
   "source": "Irish Ferries sailing-updates status tables",
   "fastShipsSeen": {
@@ -58,25 +58,25 @@
       "ship": "Isle of Innisfree",
       "arr": "12:46",
       "status": "On Time",
-      "seenOn": "2026-12-25"
+      "seenOn": "2026-12-26"
     },
     "irish-RSL-PEM|20:45": {
       "ship": "Isle of Innisfree",
       "arr": "00:46",
       "status": "On Time",
-      "seenOn": "2026-12-25"
+      "seenOn": "2026-12-26"
     },
     "irish-PEM-RSL|02:45": {
       "ship": "Isle of Innisfree",
       "arr": "06:46",
-      "status": "Arrived",
-      "seenOn": "2026-12-25"
+      "status": "On Time",
+      "seenOn": "2026-12-26"
     },
     "irish-PEM-RSL|14:45": {
       "ship": "Isle of Innisfree",
       "arr": "18:46",
       "status": "On Time",
-      "seenOn": "2026-12-25"
+      "seenOn": "2026-12-26"
     },
     "irish-HHD-DUB|13:45": {
       "ship": "Ulysses",
@@ -139,56 +139,5 @@
       "seenOn": "2026-12-24"
     }
   },
-  "unscheduled": [
-    {
-      "key": "irish-DUB-HHD|04:30",
-      "routeId": "irish-DUB-HHD",
-      "from": "DUB",
-      "to": "HHD",
-      "dep": "04:30",
-      "arr": "08:00",
-      "ship": "James Joyce",
-      "status": "Arrived"
-    },
-    {
-      "key": "irish-DUB-HHD|10:15",
-      "routeId": "irish-DUB-HHD",
-      "from": "DUB",
-      "to": "HHD",
-      "dep": "10:15",
-      "arr": "13:45",
-      "ship": "Ulysses",
-      "status": "Arrived"
-    },
-    {
-      "key": "irish-HHD-DUB|04:00",
-      "routeId": "irish-HHD-DUB",
-      "from": "HHD",
-      "to": "DUB",
-      "dep": "04:00",
-      "arr": "07:30",
-      "ship": "Ulysses",
-      "status": "Arrived"
-    },
-    {
-      "key": "irish-HHD-DUB|10:00",
-      "routeId": "irish-HHD-DUB",
-      "from": "HHD",
-      "to": "DUB",
-      "dep": "10:00",
-      "arr": "13:30",
-      "ship": "James Joyce",
-      "status": "Arrived"
-    },
-    {
-      "key": "irish-HHD-DUB|16:00",
-      "routeId": "irish-HHD-DUB",
-      "from": "HHD",
-      "to": "DUB",
-      "dep": "16:00",
-      "arr": "19:30",
-      "ship": "Ulysses",
-      "status": "Arrived"
-    }
-  ]
+  "unscheduled": []
 }
