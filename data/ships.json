@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "watchingSince": "2026-11-04",
   "source": "Irish Ferries sailing-updates status tables",
   "fastShipsSeen": {
@@ -58,25 +58,25 @@
       "ship": "Isle of Innisfree",
       "arr": "12:46",
       "status": "On Time",
-      "seenOn": "2026-12-26"
+      "seenOn": "2026-12-27"
     },
     "irish-RSL-PEM|20:45": {
       "ship": "Isle of Innisfree",
       "arr": "00:46",
       "status": "On Time",
-      "seenOn": "2026-12-26"
+      "seenOn": "2026-12-27"
     },
     "irish-PEM-RSL|02:45": {
       "ship": "Isle of Innisfree",
       "arr": "06:46",
       "status": "On Time",
-      "seenOn": "2026-12-26"
+      "seenOn": "2026-12-27"
     },
     "irish-PEM-RSL|14:45": {
       "ship": "Isle of Innisfree",
       "arr": "18:46",
       "status": "On Time",
-      "seenOn": "2026-12-26"
+      "seenOn": "2026-12-27"
     },
     "irish-HHD-DUB|13:45": {
       "ship": "Ulysses",
@@ -105,8 +105,8 @@
     "irish-DUB-HHD|10:15": {
       "ship": "Ulysses",
       "arr": "13:45",
-      "status": "Arrived",
-      "seenOn": "2026-12-25"
+      "status": "Departed",
+      "seenOn": "2026-12-27"
     },
     "irish-DUB-HHD|16:30": {
       "ship": "James Joyce",
@@ -139,5 +139,16 @@
       "seenOn": "2026-12-24"
     }
   },
-  "unscheduled": []
+  "unscheduled": [
+    {
+      "key": "irish-DUB-HHD|10:15",
+      "routeId": "irish-DUB-HHD",
+      "from": "DUB",
+      "to": "HHD",
+      "dep": "10:15",
+      "arr": "13:45",
+      "ship": "Ulysses",
+      "status": "Departed"
+    }
+  ]
 }
